@@ -1,0 +1,116 @@
+# 🔎 Tool-Using Research Agent
+
+An AI-powered research assistant that searches the web, reads webpages, and generates answers using an LLM.
+
+## 📌 Project Overview
+
+The Tool-Using Research Agent is built using Python and Streamlit. It uses Groq for AI-powered reasoning and Tavily for web search.
+
+Instead of relying only on its existing knowledge, the agent can use external tools to gather information and produce research-based answers.
+
+## ✨ Features
+
+- Search the web using Tavily.
+- Read and extract useful information from webpages.
+- Use an LLM to reason and generate answers.
+- Automatically decide which tools to use.
+- Display research answers and source URLs.
+- Simple interactive Streamlit interface.
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- Groq API
+- Tavily Search API
+- Requests
+- BeautifulSoup
+- Python-dotenv
+
+## 📂 Project Structure
+
+```text
+Tool-Using-Research-Agent/
+│
+├── tools/
+│   ├── search_tool.py
+│   └── read_tool.py
+│
+├── agent.py
+├── app.py
+├── config.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Tool-Using-Research-Agent
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure API keys
+
+Create a `.env` file in the project folder:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+TAVILY_API_KEY=your_tavily_api_key
+```
+
+Never upload your `.env` file or expose your API keys on GitHub.
+
+### 6. Run the application
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will open in your browser.
+
+## 🔄 How It Works
+
+1. User enters a research question.
+2. The AI agent analyses the question.
+3. It uses the Tavily search tool to find relevant information.
+4. It can use the webpage reading tool to extract additional details.
+5. Groq processes the gathered information and generates an answer.
+6. The application displays the answer, sources, and tool execution steps.
+
+## 🚀 Future Improvements
+
+- Add more research tools.
+- Improve answer accuracy and source verification.
+- Add conversation history.
+- Implement evaluation and performance tracking.
+- Deploy the application online.
+
+## 👩‍💻 Author
+
+B.Tech Artificial Intelligence and Data Science Student
+
+**Project:** Tool-Using Research Agent
