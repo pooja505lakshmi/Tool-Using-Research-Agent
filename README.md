@@ -100,6 +100,8 @@ The application will open in your browser.
 4. It can use the webpage reading tool to extract additional details.
 5. Groq processes the gathered information and generates an answer.
 6. The application displays the answer, sources, and tool execution steps.
+<img width="1910" height="842" alt="ai tool 1" src="https://github.com/user-attachments/assets/389bba72-821e-4815-bc70-943154850f50" />
+
 
 ## 🚀 Future Improvements
 
