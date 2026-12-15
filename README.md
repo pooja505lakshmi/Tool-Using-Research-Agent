@@ -110,7 +110,8 @@ The application will open in your browser.
 - Deploy the application online.
 
 ## 👩‍💻 Author
-
+M Pooja Lakshmi
 B.Tech Artificial Intelligence and Data Science Student
+Sathyabama institute of science and technology
 
 **Project:** Tool-Using Research Agent
