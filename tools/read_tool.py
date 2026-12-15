@@ -54,4 +54,4 @@ def read_webpage(url: str):
 
     except Exception as error:
         return {"error": f"Unexpected error: {error}"}
-s
+
