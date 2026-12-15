@@ -101,6 +101,10 @@ The application will open in your browser.
 5. Groq processes the gathered information and generates an answer.
 6. The application displays the answer, sources, and tool execution steps.
 <img width="1910" height="842" alt="ai tool 1" src="https://github.com/user-attachments/assets/389bba72-821e-4815-bc70-943154850f50" />
+<img width="1882" height="821" alt="ai tool 2" src="https://github.com/user-attachments/assets/0f2371ea-2889-4791-ab25-360c53d361fa" />
+<img width="1882" height="791" alt="ai too 3" src="https://github.com/user-attachments/assets/5be0d3b2-aff4-47e5-8a87-a14fa9f14052" />
+<img width="1752" height="796" alt="ai tool3" src="https://github.com/user-attachments/assets/fc3945b3-eca9-4dd4-9e5a-dd46d4ee3212" />
+
 
 
 ## 🚀 Future Improvements
