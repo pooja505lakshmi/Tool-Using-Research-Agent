@@ -59,17 +59,21 @@ if "research_result" in st.session_state:
     result = st.session_state["research_result"]
 
     st.divider()
-
     st.subheader("📚 Research Results")
 
     answer = result.get("answer", "No answer available.")
 
-    if answer.startswith("An error occurred:"):
+    # Remove the Sources section from the answer.
+    # Sources will be displayed separately below.
+    if "### Sources" in answer:
+        answer = answer.split("### Sources")[0].strip()
+
+    if answer.startswith("An error occurred"):
         st.error(answer)
     else:
         st.markdown(answer)
 
-    # Show research details
+    # Research details
     st.divider()
     st.subheader("🔍 Research Details")
 
@@ -78,15 +82,17 @@ if "research_result" in st.session_state:
         result.get("steps", 0)
     )
 
-    # Display sources
+    # Display sources only once
     st.subheader("🔗 Sources")
 
     sources = result.get("sources", [])
 
     if sources:
         for index, url in enumerate(sources, start=1):
-            st.markdown(f"{index}. [{url}]({url})")
+            st.markdown(f"[{index}] [{url}]({url})")
     else:
         st.info("No source URLs were collected.")
 
-    st.caption("AI-generated information should always be verified against its sources.")
+    st.caption(
+        "AI-generated information should always be verified against its sources."
+    )
