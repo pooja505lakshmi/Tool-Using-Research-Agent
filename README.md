@@ -34,6 +34,7 @@ Instead of relying only on its existing knowledge, the agent can use external to
 Tool-Using-Research-Agent/
 │
 ├── tools/
+|   |__init__.py
 │   ├── search_tool.py
 │   └── read_tool.py
 │
