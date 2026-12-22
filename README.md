@@ -2,11 +2,6 @@
 
 An AI-powered research assistant that searches the web, reads webpages, and generates answers using an LLM.
 https://tool-using-research-agent-b59ajp9ntfh6v9xshtu6cv.streamlit.app/
-## 🎥 Project Walkthrough
-
-[Watch the Tool-Using Research Agent Demo] :
-"C:\Users\Pooja\Downloads\Video Project 2 (1).mp4"
-
 ## 📌 Project Overview
 
 The Tool-Using Research Agent is built using Python and Streamlit. It uses Groq for AI-powered reasoning and Tavily for web search.
